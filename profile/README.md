@@ -28,7 +28,7 @@
 
 <br />
 
-<img src="https://img.shields.io/badge/Last%20Updated-Nov%2001%2C%202026-111827?style=for-the-badge" alt="Last Updated" />
+<img src="https://img.shields.io/badge/Last%20Updated-Dec%2001%2C%202026-111827?style=for-the-badge" alt="Last Updated" />
 
 <br />
 
@@ -107,7 +107,7 @@ Every project added here should strengthen the story of a team that builds with 
 
 | PROJECT | SUBJECT | STACK | DESCRIPTION | LAST UPDATE | BRANCHES | REPOSITORY |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Urbanairqualityindex Pollutantdriftanalysis** | AI | R, Python, PowerShell | Statistics for Machine Learning PBL — Urban AQI, pollutant drift, statistical inference and next-day prediction using R. | Oct 31, 2026 | `main`<br />`main-stable` | [`UrbanAirQualityIndex-PollutantDriftAnalysis`](https://github.com/Code-Crew-Nexus/UrbanAirQualityIndex-PollutantDriftAnalysis) |
+| **Urbanairqualityindex Pollutantdriftanalysis** | AI | R, Python, PowerShell | Statistics for Machine Learning PBL — Urban AQI, pollutant drift, statistical inference and next-day prediction using R. | Nov 01, 2026 | `main`<br />`main-stable` | [`UrbanAirQualityIndex-PollutantDriftAnalysis`](https://github.com/Code-Crew-Nexus/UrbanAirQualityIndex-PollutantDriftAnalysis) |
 | **Blockchain Network Simulation** | AI | Java, JavaScript, CSS | Simulation-based study of blockchain network decentralization, block propagation and fault tolerance using Java, graph algorithms and interactive web visualizations. | Oct 04, 2026 | `main` | [`blockchain-network-simulation`](https://github.com/Code-Crew-Nexus/blockchain-network-simulation) |
 | **Online Shopping Website** | WT | Java, CSS | A Java-based e-commerce web app with user login, product catalog, cart, and checkout using MySQL. | Jun 25, 2026 | `main`<br />`ui`<br />`upgrade/FlipZon-shopping` | [`online-shopping-website`](https://github.com/Code-Crew-Nexus/online-shopping-website) |
 | **Cognitive Load** | TBD | JavaScript, Python, CSS | Cognitive Load is an educational project. | Apr 24, 2026 | `main` | [`cognitive-load`](https://github.com/Code-Crew-Nexus/cognitive-load) |
@@ -128,15 +128,15 @@ Every project added here should strengthen the story of a team that builds with 
 <table>
 <tr>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/Code-Crew-Nexus/UrbanAirQualityIndex-PollutantDriftAnalysis/commit/d9774ca992c2038f2f5199b858030f34fe9f307e">data(live): refresh validated observations through 2026-10-30 [skip ci]</a></strong><br />
-<sub>Oct 31, 2026 · 02:00 PM IST</sub>
+<strong><a href="https://github.com/Code-Crew-Nexus/UrbanAirQualityIndex-PollutantDriftAnalysis/commit/d484a8be69d7f1581b55f48d51d5132605704a24">data(live): monthly refresh through 2026-10-31 [skip ci]</a></strong><br />
+<sub>Nov 01, 2026 · 03:17 PM IST</sub>
 
 <br /><br />
 
 <strong>Repository:</strong> <a href="https://github.com/Code-Crew-Nexus/UrbanAirQualityIndex-PollutantDriftAnalysis">UrbanAirQualityIndex-PollutantDriftAnalysis</a><br />
 <strong>Committed by:</strong> github-actions[bot]<br />
 <strong>Branch:</strong> <code>main</code><br />
-<strong>Commit:</strong> <code>d9774ca</code>
+<strong>Commit:</strong> <code>d484a8b</code>
 </td>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/Code-Crew-Nexus/blockchain-network-simulation/commit/0b434de0526d5aa3de88332f14be9a2ba00ef5a9">Merge Nexus repository license</a></strong><br />
